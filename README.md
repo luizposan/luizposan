@@ -1,3 +1,41 @@
+# Olá visitante! 👋
+
+![Visitas](https://komarev.com/ghpvc/?username=LuizPosan&color=blueviolet&style=for-the-badge)
+
+Muito prazer, eu sou o **Luiz Posan** e aqui você pode ver meu portfólio de repositórios! 💾
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=LuizPosan&show_icons=true&theme=dracula&locale=pt-br&count_private=true&rank_icon=github" alt="Luiz Posan's GitHub stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizPosan&layout=compact&theme=dracula&locale=pt-br&langs_count=8&hide=html,css" alt="Top Langs" height="150" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=LuizPosan&theme=dracula&locale=pt_BR&hide_border=true" alt="GitHub Streak" height="150" />
+</p>
+
+---
+
+## 🎓 Formação Acadêmica
+
+- 🏫 **Tecnologia da Informação** - Cursando (Faculdade de TI)
+
+---
+
+## 📚 Cursos & Certificações
+
+### Em andamento:
+| Curso | Plataforma | Status |
+|-------|------------|--------|
+| 🖥️ CC50: Introdução à Ciência da Computação | Harvard | ⏳ Em andamento |
+| 💻 Formação em Desenvolvimento | DIO | ⏳ Em andamento |
+| ⚛️ React - Do zero ao mestre | Online | ⏳ Em andamento |
+
+---
+
 ## 🚀 Estudos em Engenharia de Dados: Arquitetura Lakehouse
 
 Atualmente, venho me aprofundando no ecossistema de **Engenharia de Dados moderno**, explorando como construir pipelines escaláveis e em tempo real. 
