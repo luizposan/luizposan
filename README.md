@@ -1,80 +1,48 @@
-# Olá visitante! 👋
+## 🚀 Estudos em Engenharia de Dados: Arquitetura Lakehouse
 
-Muito prazer, eu sou o **Luiz Posan** e aqui você pode ver meu portfólio de repositórios! 💾
+Atualmente, venho me aprofundando no ecossistema de **Engenharia de Dados moderno**, explorando como construir pipelines escaláveis e em tempo real. 
 
----
+No meu ambiente de estudos, estou desenhando e testando uma arquitetura baseada no padrão **Lakehouse** (Arquitetura Medallion), focada em ingestão via streaming e governança de dados.
 
-## 📊 Estatísticas do GitHub
+### 🔄 O fluxo que estou estudando:
 
-![Luiz Posan's GitHub stats](https://github-readme-stats.vercel.app/api?username=LuizPosan&show_icons=true&theme=dracula)
+```mermaid
+graph LR
+    %% Fontes
+    MySQL[(MySQL pedidos)]
+    Eventos[Eventos de pagamento]
+    Neo4j[(Neo4j catálogo)]
 
----
+    %% Mensageria
+    Kafka[Kafka]
 
-## 🎓 Formação Acadêmica
+    %% Ingestão e Armazenamento
+    Connect[Kafka Connect<br/>Debezium + Iceberg sink]
+    S3[(RustFS - S3)]
 
-- 🏫 **Faculdade de TI** - Cursando (Tecnologia da Informação)
+    %% Governança e Consulta
+    Polaris[Polaris]
+    Trino[Trino]
 
----
+    %% Consumo
+    DBT[dbt<br/>bronze -> silver -> gold]
+    Superset[Superset]
 
-## 📚 Cursos & Certificações
+    %% Fluxos
+    MySQL -. binlog - CDC .-> Kafka
+    Eventos --> Kafka
+    Neo4j -. snapshot opcional .-> Kafka
+    
+    Kafka --> Connect
+    Connect --> S3
+    
+    S3 --> Polaris
+    Polaris --> Trino
+    
+    Trino --> DBT
+    Trino --> Superset
 
-### Em andamento:
-| Curso | Plataforma | Status |
-|-------|------------|--------|
-| 🖥️ CC50: Introdução à Ciência da Computação | Harvard (CC50) | ⏳ Em andamento |
-| 💻 Formação em Desenvolvimento | DIO | ⏳ Em andamento |
-| ⚛️ React - Do zero ao mestre | (Sua plataforma) | ⏳ Em andamento |
-
----
-
-## 🧠 Órgãos transversais
-
-Sou apaixonado por **aprender** e **ensinar**! 
-
-Abaixo você pode ver as tecnologias que utilizo no meu dia a dia:
-
-### 💻 Tecnologias & Ferramentas
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-</p>
-
-### 🛠️ Ferramentas que utilizo
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white" />
-</p>
-
----
-
-## 🌎 Idiomas
-
-- 🇧🇷 **Português** - Nativo
-- 🇺🇸 **Inglês** - Intermediário/Avançado
-
----
-
-## 📈 Principais idiomas (código)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LuizPosan&layout=compact&theme=dracula)
-
----
-
-## 📫 Contato
-
-Vamos nos conectar! Você pode me encontrar nas redes abaixo:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-porfiro-525726221/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LuizPosan)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luizposan@gmail.com)
-
----
-
-⭐️ Obrigado pela visita! Volte sempre! 🚀
+    %% Estilização
+    classDef default fill:#2d333b,stroke:#444c56,stroke-width:2px,color:#adbac7;
+    classDef storage fill:#1c2128,stroke:#768390,stroke-width:2px,color:#adbac7;
+    class MySQL,Neo4j,S3 storage;
