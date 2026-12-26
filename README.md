@@ -1,86 +1,21 @@
-# Olá visitante! 👋
+# Olá, eu sou Luiz Porfiro dos Santos 👋
 
-![Visitas](https://komarev.com/ghpvc/?username=LuizPosan&color=blueviolet&style=for-the-badge)
+📍 Araraquara/SP · Estudante de **ADS** na Faculdade Metropolitana (fev/2025–fev/2027) · Buscando **estágio em TI** (remoto, híbrido ou presencial)
 
-Muito prazer, eu sou o **Luiz Posan** e aqui você pode ver meu portfólio de repositórios! 💾
+Estudo TI há 2 anos e construo projetos próprios com a **Posan Ti**.
 
----
+## Formação
+- 🎓 Análise e Desenvolvimento de Sistemas (ADS) — Faculdade Metropolitana (cursando)
+- 🏆 **80+ certificados na DIO** — perfil nível 12, 23 habilidades, 9 artigos
+- 📚 **CC50** — O Curso de Ciência da Computação de Harvard no Brasil
 
-## 📊 Estatísticas do GitHub
+## Tecnologias
+JavaScript · Python · Java · HTML · CSS · React · Git/GitHub · AWS (fundamentos) · Agentes de IA · Engenharia de Prompts · Testes de Software
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=LuizPosan&show_icons=true&theme=dracula&locale=pt-br&count_private=true&rank_icon=github" alt="Luiz Posan's GitHub stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizPosan&layout=compact&theme=dracula&locale=pt-br&langs_count=8&hide=html,css" alt="Top Langs" height="150" />
-</p>
+## Projetos
+- **Posan Ti — agentes de gestão para pequenos negócios:** posto de gasolina, padaria, pet shop e barbearia (vendas, estoque, caixa, contas a pagar, clientes e fiado)
+- **JARVIS GTM TRADER PRO AI:** agente de IA para análise de mercado, com voz e leitura de foto/print
 
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=LuizPosan&theme=dracula&locale=pt_BR&hide_border=true" alt="GitHub Streak" height="150" />
-</p>
-
----
-
-## 🎓 Formação Acadêmica
-
-- 🏫 **Tecnologia da Informação** - Cursando (Faculdade de TI)
-
----
-
-## 📚 Cursos & Certificações
-
-### Em andamento:
-| Curso | Plataforma | Status |
-|-------|------------|--------|
-| 🖥️ CC50: Introdução à Ciência da Computação | Harvard | ⏳ Em andamento |
-| 💻 Formação em Desenvolvimento | DIO | ⏳ Em andamento |
-| ⚛️ React - Do zero ao mestre | Online | ⏳ Em andamento |
-
----
-
-## 🚀 Estudos em Engenharia de Dados: Arquitetura Lakehouse
-
-Atualmente, venho me aprofundando no ecossistema de **Engenharia de Dados moderno**, explorando como construir pipelines escaláveis e em tempo real. 
-
-No meu ambiente de estudos, estou desenhando e testando uma arquitetura baseada no padrão **Lakehouse** (Arquitetura Medallion), focada em ingestão via streaming e governança de dados.
-
-### 🔄 O fluxo que estou estudando:
-
-```mermaid
-graph LR
-    %% Fontes
-    MySQL[(MySQL pedidos)]
-    Eventos[Eventos de pagamento]
-    Neo4j[(Neo4j catálogo)]
-
-    %% Mensageria
-    Kafka[Kafka]
-
-    %% Ingestão e Armazenamento
-    Connect[Kafka Connect<br/>Debezium + Iceberg sink]
-    S3[(RustFS - S3)]
-
-    %% Governança e Consulta
-    Polaris[Polaris]
-    Trino[Trino]
-
-    %% Consumo
-    DBT[dbt<br/>bronze -> silver -> gold]
-    Superset[Superset]
-
-    %% Fluxos
-    MySQL -. binlog - CDC .-> Kafka
-    Eventos --> Kafka
-    Neo4j -. snapshot opcional .-> Kafka
-    
-    Kafka --> Connect
-    Connect --> S3
-    
-    S3 --> Polaris
-    Polaris --> Trino
-    
-    Trino --> DBT
-    Trino --> Superset
-
-    %% Estilização
-    classDef default fill:#2d333b,stroke:#444c56,stroke-width:2px,color:#adbac7;
-    classDef storage fill:#1c2128,stroke:#768390,stroke-width:2px,color:#adbac7;
-    class MySQL,Neo4j,S3 storage;
+## Contato
+- 💼 LinkedIn: https://www.linkedin.com/in/luiz-porfiro-525726221/
+- 📧 luizposan@gmail.com
