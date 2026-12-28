@@ -2,11 +2,11 @@
 
 # Olá, eu sou Luiz Porfiro dos Santos 👋
 
-<img src="https://img.shields.io/badge/Desenvolvedor%20Full%20Stack%20em%20forma%C3%A7%C3%A3o-%7C%20Estudante%20de%20ADS-0969DA?style=for-the-badge" alt="Desenvolvedor Full Stack em formação | Estudante de ADS" />
+<img src="https://img.shields.io/badge/Desenvolvedor%20Full-stack%20em%20forma%C3%A7%C3%A3o-%7C%20Estudante%20de%20ADS-0969DA?style=for-the-badge" alt="Desenvolvedor Full-stack em formação | Estudante de ADS" />
 
 </div>
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na **Faculdade Metropolitana** (fev/2025–fev/2027), moro em **Araraquara/SP** e estudo TI há **2 anos**. Tenho **80+ certificados na DIO** e faço o **CC50 — O Curso de Ciência da Computação de Harvard no Brasil**. Construo **agentes de IA** e **sistemas de gestão** na **Posan Ti** e estou buscando uma oportunidade de **estágio em TI** (remoto, híbrido ou presencial).
+Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na **Faculdade Metropolitana** (fev/2025–fev/2027), moro em **Araraquara/SP** e estudo TI há **2 anos**. Tenho **80+ certificados na DIO** e faço o **CC50 — O Curso de Ciência da Computação de Harvard no Brasil**. Construo **agentes de IA** e **sistemas de gestão** na **Posan TI** e estou buscando uma oportunidade de **estágio em TI** (remoto, híbrido ou presencial).
 
 <div align="center">
 
@@ -56,11 +56,11 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na **Faculdade
 
 ## 💻 Projetos
 
-- **Posan Ti — agentes de gestão para pequenos negócios:** posto de gasolina, padaria, pet shop e barbearia (vendas, estoque, caixa, contas a pagar, clientes e fiado)
-- **JARVIS GTM TRADER PRO AI:** agente de IA para análise de mercado, com voz e leitura de foto/print
+- **Posan TI — agentes de gestão para pequenos negócios:** posto de gasolina, padaria, pet shop e barbearia (vendas, estoque, caixa, contas a pagar, clientes e fiado)
+- **JARVIS GTM TRADER PRO AI:** agente de IA para análise de mercado, com voz e leitura de captura de tela
 - **[controle-estoque-python](https://github.com/luizposan/controle-estoque-python):** sistema de controle de estoque em Python
 - **[MeuSite](https://github.com/luizposan/MeuSite):** site pessoal em HTML
-- **[Sistema-Banc-rio-](https://github.com/luizposan/Sistema-Banc-rio-):** sistema bancário em Python
+- **[sistema-bancario](https://github.com/luizposan/sistema-bancario):** sistema bancário em Python
 - **[sistema-cadastro-flask](https://github.com/luizposan/sistema-cadastro-flask):** sistema de cadastro em Python com Flask
 
 ## 📬 Contato
