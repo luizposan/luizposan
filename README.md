@@ -2,7 +2,7 @@
 
 # Olá, eu sou Luiz Porfiro dos Santos 👋
 
-<img src="https://img.shields.io/badge/Desenvolvedor%20Full-stack%20em%20forma%C3%A7%C3%A3o-%7C%20Estudante%20de%20ADS-0969DA?style=for-the-badge" alt="Desenvolvedor Full-stack em formação | Estudante de ADS" />
+<img src="https://img.shields.io/badge/Desenvolvedor%20Full--stack%20em%20forma%C3%A7%C3%A3o-%7C%20Estudante%20de%20ADS-0969DA?style=for-the-badge" alt="Desenvolvedor Full-stack em formação | Estudante de ADS" />
 
 </div>
 
